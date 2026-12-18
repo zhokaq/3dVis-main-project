@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/shaders">
+        <file alias="fullscreen.vert">shaders/fullscreen.vert</file>
+        <file alias="path_trace.frag">shaders/path_trace.frag</file>
+        <file alias="display.frag">shaders/display.frag</file>
+    </qresource>
+</RCC>
